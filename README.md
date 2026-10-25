@@ -9,18 +9,19 @@
 
 ---
 
-## 下载（Release）
+## 下载
 
-到本仓库右侧 **Releases** 页面下载对应形态的最新版，无需安装、解压即用：
+最新版本：**[Releases → v5.1.16](https://github.com/code-outpost/github-repo/releases/tag/v5.1.16)**
+（点击下面的文件名即可直接下载，无需安装、解压即用）
 
-| 形态 | 文件 | 体积 | 适用场景 |
-|------|------|------|----------|
-| **Go 独立版 ★推荐** | `NetScan-Pro-Go.exe` | ~3.5 MB | 内网 / 离线 / U 盘。纯原生 Go 界面，**不依赖浏览器、Electron、WebView2、任何运行时** |
-| Go 独立版（32 位） | `NetScan-Pro-Go-x86.exe` | ~3.0 MB | 老机器 / 32 位 Windows |
-| Go 独立版（ARM64） | `NetScan-Pro-Go-arm64.exe` | ~9.7 MB | Windows on ARM |
-| 完整版 | `NetScan-Pro-Full-4.0.19.exe` | ~60 MB | 自带 Chromium，界面最丰富 |
-| Lite 版 | `NetScan-Pro-Lite-4.0.19-Offline.zip` | ~1.2 MB | Neutralino 轻量壳，解压后 exe + resources.neu 需同目录 |
-| 单文件网页版 | `NetScan-Pro-Standalone-4.0.19.html` | ~280 KB | 单个 HTML，双击用浏览器打开即用，方便发给同事 |
+| 形态 | 文件（点击下载） | 体积 | 适用场景 |
+|------|------------------|------|----------|
+| **Go 独立版 ★推荐** | [NetScan-Pro-Go.exe](https://github.com/code-outpost/github-repo/releases/download/v5.1.16/NetScan-Pro-Go.exe) | 3.5 MB | 内网 / 离线 / U 盘。纯原生 Go 界面，**不依赖浏览器、Electron、WebView2、任何运行时** |
+| Go 独立版（32 位） | [NetScan-Pro-Go-x86.exe](https://github.com/code-outpost/github-repo/releases/download/v5.1.16/NetScan-Pro-Go-x86.exe) | 3.0 MB | 老机器 / 32 位 Windows |
+| Go 独立版（ARM64） | [NetScan-Pro-Go-arm64.exe](https://github.com/code-outpost/github-repo/releases/download/v5.1.16/NetScan-Pro-Go-arm64.exe) | 9.7 MB | Windows on ARM |
+| 完整版 | [NetScan-Pro-Full-4.0.19.exe](https://github.com/code-outpost/github-repo/releases/download/v5.1.16/NetScan-Pro-Full-4.0.19.exe) | 60 MB | 自带 Chromium，界面最丰富 |
+| Lite 版 | [NetScan-Pro-Lite-4.0.19-Offline.zip](https://github.com/code-outpost/github-repo/releases/download/v5.1.16/NetScan-Pro-Lite-4.0.19-Offline.zip) | 1.2 MB | Neutralino 轻量壳，解压后 exe + resources.neu **必须同目录** |
+| 单文件网页版 | [NetScan-Pro-Standalone-4.0.19.html](https://github.com/code-outpost/github-repo/releases/download/v5.1.16/NetScan-Pro-Standalone-4.0.19.html) | 281 KB | 单个 HTML，双击用浏览器打开即用，方便发给同事 |
 
 **直接双击即可运行**，所有数据（收藏 / 历史 / 设置）保存在 exe 同目录，换版本不丢失。
 
