@@ -1,0 +1,21 @@
+# 构建缓存（体积巨大，不要提交）
+.buildcache/
+node_modules/
+dist/
+release/
+_old/
+_oldbuild/
+
+# 日志与本地数据
+*.log
+netscan_history.json
+netscan_favs.json
+netscan_settings.json
+netscan_data.json
+.storage/
+feedback/
+
+# 系统
+Thumbs.db
+.DS_Store
+nul
