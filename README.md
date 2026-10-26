@@ -4,7 +4,8 @@
 识别类型（摄像头 / 路由器 / 打印机 / NAS / 交换机 / PC）、MAC 与厂商、开放端口、
 主机名与工作组，并支持收藏、导出、网段网格可视化、WoL 网络唤醒、路由追踪。
 
-> 官网：<https://github.com/code-outpost>
+> 官网落地页：<https://code-outpost.github.io/github-repo/>
+> 仓库：<https://github.com/code-outpost/github-repo>
 > 作者：BY 小阿健
 
 ---
