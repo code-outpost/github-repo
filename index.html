@@ -143,14 +143,14 @@
 
 <div class="hero">
   <div class="wrap">
-    <span class="badge"><span class="dot"></span> 最新版本 v5.1.16 · 2026-10-26</span>
+    <span class="badge"><span class="dot"></span> 最新版本 v5.1.17 · 2026-12-03</span>
     <h1>扫清你的局域网</h1>
     <p class="sub">
       一个离线可用、绿色免安装的局域网设备扫描工具。一键扫出网段内所有在线设备，
       自动识别设备类型、厂商、开放端口，支持网段可视化、网络唤醒与导出。
     </p>
     <div class="cta">
-      <a class="btn btn-primary" href="https://github.com/code-outpost/github-repo/releases/download/v5.1.16/NetScan-Pro-Go.exe">
+      <a class="btn btn-primary" href="https://github.com/code-outpost/github-repo/releases/download/v5.1.17/NetScan-Pro-Go.exe">
         ↓ 下载 Go 独立版（3.5 MB）
       </a>
       <a class="btn btn-ghost" href="#download">查看全部版本</a>
@@ -175,7 +175,7 @@
         <p>纯原生 Go 界面，单文件 exe，<strong>不依赖浏览器、Electron、WebView2 或任何运行时</strong>。内网、离线、U 盘随身携带的首选。</p>
         <div class="row">
           <span class="size">x64 · 3.5 MB</span>
-          <a class="dl" href="https://github.com/code-outpost/github-repo/releases/download/v5.1.16/NetScan-Pro-Go.exe">下载</a>
+          <a class="dl" href="https://github.com/code-outpost/github-repo/releases/download/v5.1.17/NetScan-Pro-Go.exe">下载</a>
         </div>
       </div>
 
@@ -187,7 +187,7 @@
         <p>用于老旧机器或 32 位 Windows 系统，功能与 x64 版完全一致。</p>
         <div class="row">
           <span class="size">x86 · 3.0 MB</span>
-          <a class="dl" href="https://github.com/code-outpost/github-repo/releases/download/v5.1.16/NetScan-Pro-Go-x86.exe">下载</a>
+          <a class="dl" href="https://github.com/code-outpost/github-repo/releases/download/v5.1.17/NetScan-Pro-Go-x86.exe">下载</a>
         </div>
       </div>
 
@@ -199,7 +199,7 @@
         <p>用于 Windows on ARM 设备（如骁龙本、ARM 平板/迷你主机）。</p>
         <div class="row">
           <span class="size">ARM64 · 9.7 MB</span>
-          <a class="dl" href="https://github.com/code-outpost/github-repo/releases/download/v5.1.16/NetScan-Pro-Go-arm64.exe">下载</a>
+          <a class="dl" href="https://github.com/code-outpost/github-repo/releases/download/v5.1.17/NetScan-Pro-Go-arm64.exe">下载</a>
         </div>
       </div>
 
@@ -211,7 +211,7 @@
         <p>自带 Chromium 运行时，网页版界面最丰富，视觉与交互体验最佳。</p>
         <div class="row">
           <span class="size">x64 · 60 MB</span>
-          <a class="dl" href="https://github.com/code-outpost/github-repo/releases/download/v5.1.16/NetScan-Pro-Full-4.0.19.exe">下载</a>
+          <a class="dl" href="https://github.com/code-outpost/github-repo/releases/download/v5.1.17/NetScan-Pro-Full-4.0.20.exe">下载</a>
         </div>
       </div>
 
@@ -223,7 +223,7 @@
         <p>轻量壳，体积小巧。解压后 exe 与 resources.neu <strong>必须放在同一目录</strong>。</p>
         <div class="row">
           <span class="size">ZIP · 1.2 MB</span>
-          <a class="dl" href="https://github.com/code-outpost/github-repo/releases/download/v5.1.16/NetScan-Pro-Lite-4.0.19-Offline.zip">下载</a>
+          <a class="dl" href="https://github.com/code-outpost/github-repo/releases/download/v5.1.17/NetScan-Pro-Lite-4.0.20-Offline.zip">下载</a>
         </div>
       </div>
 
@@ -235,7 +235,7 @@
         <p>仅一个 HTML 文件，双击用浏览器打开即用。适合发给同事，无需安装。</p>
         <div class="row">
           <span class="size">HTML · 281 KB</span>
-          <a class="dl" href="https://github.com/code-outpost/github-repo/releases/download/v5.1.16/NetScan-Pro-Standalone-4.0.19.html">下载</a>
+          <a class="dl" href="https://github.com/code-outpost/github-repo/releases/download/v5.1.17/NetScan-Pro-Standalone-4.0.20.html">下载</a>
         </div>
       </div>
 
@@ -268,19 +268,29 @@
     </div>
     <div class="log">
       <div class="log-item">
-        <h3>Go 独立版 v5.1.16 <span class="date">2026-10-26</span></h3>
+        <h3>Go 独立版 v5.1.17 <span class="date">2026-12-03</span></h3>
         <ul>
-          <li><strong>修复小网扫描不出来</strong>：/31 点对点链路与 /32 主机路由按 RFC 3021 没有网络/广播地址，旧版无条件跳过首/尾地址导致扫描目标为 0，一台都扫不到。</li>
-          <li><strong>修复本机网络误识别成小网</strong>：网卡检测排除 /31、/32（VPN/拨号/热点常见），多网卡时优先掩码 /8~/24 的真实局域网段。</li>
-          <li>新增「意见反馈」：填写内容并附加截图即可提交到作者邮箱。</li>
-          <li>关于页新增官网入口。</li>
+          <li><strong>修复严重资源泄漏</strong>：网格扫描绘制每帧新建数百个 GDI 画刷/字体从不释放，扫描约 20~30 秒即耗尽句柄上限、整个窗口绘制失效。现已缓存复用。</li>
+          <li><strong>修复命令行重定向失效</strong>：<code>--scan ... &gt; 结果.txt</code> 或管道时输出不再丢失。</li>
+          <li><strong>修复闪退</strong>：网段/范围输入含 IPv6 地址时不再崩溃，改为明确报错。</li>
+          <li>修复停止后立即重扫时历史记录被旧扫描污染、子网计算器 /31 /32 显示倒序、反馈正文 &amp;/中文被截断、崩溃日志缺失、CLI 末段简写报错、数字简写前导零、长中文标题截断乱码等 9 项问题。</li>
         </ul>
       </div>
       <div class="log-item">
-        <h3>网页版 v4.0.19 <span class="date">2026-10-26</span></h3>
+        <h3>网页版 v4.0.20 <span class="date">2026-12-03</span></h3>
         <ul>
-          <li>同步修复本机网络误识别成小网的问题。</li>
-          <li>同步新增意见反馈入口与官网入口。</li>
+          <li><strong>修复定时扫描/持续监控静默不执行</strong>：本机网段取值字段缺失导致空转。</li>
+          <li><strong>修复前台/后台扫描互相污染</strong>：两者互斥，不再结果错位、停止失灵。</li>
+          <li><strong>安全修复（XSS）</strong>：设备主机名/MAC/厂商/日志全部转义后渲染，杜绝局域网恶意设备经 NetBIOS 名注入脚本。</li>
+          <li>修复监控列表不持久化、保存设置后定时/监控不生效、退出前改动丢失、弱在线重复计入在线数、超大网段冻结界面、XML 导出非法、子网计算器 /31 /32、快捷键跳转错误等 9 项问题。</li>
+        </ul>
+      </div>
+      <div class="log-item">
+        <h3>v5.1.16 / v4.0.19 <span class="date">2026-10-26</span></h3>
+        <ul>
+          <li><strong>修复小网扫描不出来</strong>：/31、/32 按 RFC 3021 不再跳过任何地址。</li>
+          <li><strong>修复本机网络误识别成小网</strong>：网卡检测排除 VPN/热点主机路由。</li>
+          <li>新增「意见反馈」（收件箱 2931424924@qq.com）与官网入口。</li>
         </ul>
       </div>
       <div class="log-item">
