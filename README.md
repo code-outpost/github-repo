@@ -12,17 +12,17 @@
 
 ## 下载
 
-最新版本：**[Releases → v5.1.17](https://github.com/code-outpost/github-repo/releases/tag/v5.1.17)**
+最新版本：**[Releases → v5.1.18](https://github.com/code-outpost/github-repo/releases/tag/v5.1.18)**
 （点击下面的文件名即可直接下载，无需安装、解压即用）
 
 | 形态 | 文件（点击下载） | 体积 | 适用场景 |
 |------|------------------|------|----------|
-| **Go 独立版 ★推荐** | [NetScan-Pro-Go.exe](https://github.com/code-outpost/github-repo/releases/download/v5.1.17/NetScan-Pro-Go.exe) | 3.5 MB | 内网 / 离线 / U 盘。纯原生 Go 界面，**不依赖浏览器、Electron、WebView2、任何运行时** |
-| Go 独立版（32 位） | [NetScan-Pro-Go-x86.exe](https://github.com/code-outpost/github-repo/releases/download/v5.1.17/NetScan-Pro-Go-x86.exe) | 3.0 MB | 老机器 / 32 位 Windows |
-| Go 独立版（ARM64） | [NetScan-Pro-Go-arm64.exe](https://github.com/code-outpost/github-repo/releases/download/v5.1.17/NetScan-Pro-Go-arm64.exe) | 9.7 MB | Windows on ARM |
-| 完整版 | [NetScan-Pro-Full-4.0.20.exe](https://github.com/code-outpost/github-repo/releases/download/v5.1.17/NetScan-Pro-Full-4.0.20.exe) | 60 MB | 自带 Chromium，界面最丰富 |
-| Lite 版 | [NetScan-Pro-Lite-4.0.20-Offline.zip](https://github.com/code-outpost/github-repo/releases/download/v5.1.17/NetScan-Pro-Lite-4.0.20-Offline.zip) | 1.2 MB | Neutralino 轻量壳，解压后 exe + resources.neu **必须同目录** |
-| 单文件网页版 | [NetScan-Pro-Standalone-4.0.20.html](https://github.com/code-outpost/github-repo/releases/download/v5.1.17/NetScan-Pro-Standalone-4.0.20.html) | 281 KB | 单个 HTML，双击用浏览器打开即用，方便发给同事 |
+| **Go 独立版 ★推荐** | [NetScan-Pro-Go.exe](https://github.com/code-outpost/github-repo/releases/download/v5.1.18/NetScan-Pro-Go.exe) | 9.8 MB | 内网 / 离线 / U 盘。纯原生 Go 界面，**不依赖浏览器、Electron、WebView2、任何运行时** |
+| Go 独立版（32 位） | [NetScan-Pro-Go-x86.exe](https://github.com/code-outpost/github-repo/releases/download/v5.1.18/NetScan-Pro-Go-x86.exe) | 9.2 MB | 老机器 / 32 位 Windows |
+| Go 独立版（ARM64） | [NetScan-Pro-Go-arm64.exe](https://github.com/code-outpost/github-repo/releases/download/v5.1.18/NetScan-Pro-Go-arm64.exe) | 9.3 MB | Windows on ARM |
+| 完整版 | [NetScan-Pro-Full-4.0.21.exe](https://github.com/code-outpost/github-repo/releases/download/v5.1.18/NetScan-Pro-Full-4.0.21.exe) | 60 MB | 自带 Chromium，界面最丰富 |
+| Lite 版 | [NetScan-Pro-Lite-4.0.21-Offline.zip](https://github.com/code-outpost/github-repo/releases/download/v5.1.18/NetScan-Pro-Lite-4.0.21-Offline.zip) | 1.2 MB | Neutralino 轻量壳，解压后 exe + resources.neu **必须同目录** |
+| 单文件网页版 | [NetScan-Pro-Standalone-4.0.21.html](https://github.com/code-outpost/github-repo/releases/download/v5.1.18/NetScan-Pro-Standalone-4.0.21.html) | 295 KB | 单个 HTML，双击用浏览器打开即用，方便发给同事 |
 
 **直接双击即可运行**，所有数据（收藏 / 历史 / 设置）保存在 exe 同目录，换版本不丢失。
 
@@ -50,7 +50,7 @@
 
 ## 版本
 
-- Go 独立版：**v5.1.17**
-- 网页版（Full / Lite / Standalone）：**v4.0.20**
+- Go 独立版：**v5.1.18**
+- 网页版（Full / Lite / Standalone）：**v4.0.21**
 
-**v5.1.17 / v4.0.20 要点（2026-12-03）**：修复网格扫描 GDI 句柄泄漏（扫描数十秒后界面绘制失效）、命令行重定向失效、IPv6 输入闪退、历史记录污染；网页版修复定时扫描/监控静默不执行、前台后台扫描互相污染、NetBIOS 主机名 XSS、监控列表不持久化等。完整列表见软件内「关于 / 更新」页。
+**v5.1.18 / v4.0.21 要点（2026-12-06）**：修复禁 ping + 自定义端口设备扫不出、自定义端口误判弱在线、netsh 中文 GBK 解码 / 四种 MAC 格式 / 陈旧 ARP 条目误报等扫描缺陷；新增网络体检（CLI `--diagnose`）与测试帮助 / 交换机配置组网指引。上一版 v5.1.17 / v4.0.20 修复了 GDI 句柄泄漏、IPv6 闪退、定时扫描失效、前后台扫描互污染、NetBIOS XSS 等。完整列表见软件内「关于 / 更新」页。
