@@ -143,15 +143,15 @@
 
 <div class="hero">
   <div class="wrap">
-    <span class="badge"><span class="dot"></span> 最新版本 v5.1.17 · 2026-12-03</span>
+    <span class="badge"><span class="dot"></span> 最新版本 v5.1.18 · 2026-12-06</span>
     <h1>扫清你的局域网</h1>
     <p class="sub">
       一个离线可用、绿色免安装的局域网设备扫描工具。一键扫出网段内所有在线设备，
       自动识别设备类型、厂商、开放端口，支持网段可视化、网络唤醒与导出。
     </p>
     <div class="cta">
-      <a class="btn btn-primary" href="https://github.com/code-outpost/github-repo/releases/download/v5.1.17/NetScan-Pro-Go.exe">
-        ↓ 下载 Go 独立版（3.5 MB）
+      <a class="btn btn-primary" href="https://github.com/code-outpost/github-repo/releases/download/v5.1.18/NetScan-Pro-Go.exe">
+        ↓ 下载 Go 独立版（9.8 MB）
       </a>
       <a class="btn btn-ghost" href="#download">查看全部版本</a>
     </div>
@@ -174,8 +174,8 @@
         </div>
         <p>纯原生 Go 界面，单文件 exe，<strong>不依赖浏览器、Electron、WebView2 或任何运行时</strong>。内网、离线、U 盘随身携带的首选。</p>
         <div class="row">
-          <span class="size">x64 · 3.5 MB</span>
-          <a class="dl" href="https://github.com/code-outpost/github-repo/releases/download/v5.1.17/NetScan-Pro-Go.exe">下载</a>
+          <span class="size">x64 · 9.8 MB</span>
+          <a class="dl" href="https://github.com/code-outpost/github-repo/releases/download/v5.1.18/NetScan-Pro-Go.exe">下载</a>
         </div>
       </div>
 
@@ -186,8 +186,8 @@
         </div>
         <p>用于老旧机器或 32 位 Windows 系统，功能与 x64 版完全一致。</p>
         <div class="row">
-          <span class="size">x86 · 3.0 MB</span>
-          <a class="dl" href="https://github.com/code-outpost/github-repo/releases/download/v5.1.17/NetScan-Pro-Go-x86.exe">下载</a>
+          <span class="size">x86 · 9.2 MB</span>
+          <a class="dl" href="https://github.com/code-outpost/github-repo/releases/download/v5.1.18/NetScan-Pro-Go-x86.exe">下载</a>
         </div>
       </div>
 
@@ -198,8 +198,8 @@
         </div>
         <p>用于 Windows on ARM 设备（如骁龙本、ARM 平板/迷你主机）。</p>
         <div class="row">
-          <span class="size">ARM64 · 9.7 MB</span>
-          <a class="dl" href="https://github.com/code-outpost/github-repo/releases/download/v5.1.17/NetScan-Pro-Go-arm64.exe">下载</a>
+          <span class="size">ARM64 · 9.3 MB</span>
+          <a class="dl" href="https://github.com/code-outpost/github-repo/releases/download/v5.1.18/NetScan-Pro-Go-arm64.exe">下载</a>
         </div>
       </div>
 
@@ -211,7 +211,7 @@
         <p>自带 Chromium 运行时，网页版界面最丰富，视觉与交互体验最佳。</p>
         <div class="row">
           <span class="size">x64 · 60 MB</span>
-          <a class="dl" href="https://github.com/code-outpost/github-repo/releases/download/v5.1.17/NetScan-Pro-Full-4.0.20.exe">下载</a>
+          <a class="dl" href="https://github.com/code-outpost/github-repo/releases/download/v5.1.18/NetScan-Pro-Full-4.0.21.exe">下载</a>
         </div>
       </div>
 
@@ -223,7 +223,7 @@
         <p>轻量壳，体积小巧。解压后 exe 与 resources.neu <strong>必须放在同一目录</strong>。</p>
         <div class="row">
           <span class="size">ZIP · 1.2 MB</span>
-          <a class="dl" href="https://github.com/code-outpost/github-repo/releases/download/v5.1.17/NetScan-Pro-Lite-4.0.20-Offline.zip">下载</a>
+          <a class="dl" href="https://github.com/code-outpost/github-repo/releases/download/v5.1.18/NetScan-Pro-Lite-4.0.21-Offline.zip">下载</a>
         </div>
       </div>
 
@@ -234,8 +234,8 @@
         </div>
         <p>仅一个 HTML 文件，双击用浏览器打开即用。适合发给同事，无需安装。</p>
         <div class="row">
-          <span class="size">HTML · 281 KB</span>
-          <a class="dl" href="https://github.com/code-outpost/github-repo/releases/download/v5.1.17/NetScan-Pro-Standalone-4.0.20.html">下载</a>
+          <span class="size">HTML · 295 KB</span>
+          <a class="dl" href="https://github.com/code-outpost/github-repo/releases/download/v5.1.18/NetScan-Pro-Standalone-4.0.21.html">下载</a>
         </div>
       </div>
 
@@ -267,6 +267,15 @@
       <p>近期重点修复与新增能力。</p>
     </div>
     <div class="log">
+      <div class="log-item">
+        <h3>Go 独立版 v5.1.18 / 网页版 v4.0.21 <span class="date">2026-12-06</span></h3>
+        <ul>
+          <li><strong>修复「扫不出来」</strong>：禁用 ping 但开放自定义端口的设备现在能被发现；自定义端口命中不再被误判为「弱在线」。</li>
+          <li><strong>修复 ARP 邻居表解析</strong>：netsh 中文 GBK 输出正确解码；MAC 兼容 <code>-</code> / <code>:</code> / Cisco 点分 / 无分隔四种格式；「无法访问 / 陈旧」条目不再误报在线；修复短 MAC 导致的界面闪退。</li>
+          <li><strong>新增「网络体检」</strong>：一键检查网卡真实性（排除 VPN /31 /32）、目标网段一致性、ping / netsh / arp 可用性、ARP 邻居表与网关连通，并逐项给出修复建议（CLI 支持 <code>--diagnose</code>）。</li>
+          <li><strong>新增测试帮助与交换机组网指引</strong>：扫描失败三大根因、端口隔离 / 私有 VLAN / AP 客户端隔离 / Trunk / DHCP Snooping / 端口镜像 SPAN / 跨网段巡检的配置建议。</li>
+        </ul>
+      </div>
       <div class="log-item">
         <h3>Go 独立版 v5.1.17 <span class="date">2026-12-03</span></h3>
         <ul>
